@@ -38,6 +38,7 @@
         "DB_CONNECTION": "pgsql",
         "DB_PORT": "6543",
         "DB_SSLMODE": "require",
+        "DB_EMULATE_PREPARES": "true",
         "NVIDIA_TIMEOUT": "6"
     }
 }
