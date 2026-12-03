@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OmniDesk — Customer Service Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <div class="brand">
+          <div class="brand-mark">O</div>
+          <div><strong>OmniDesk</strong><span>service hub</span></div>
+        </div>
+
+        <div class="workspace-switcher">
+          <div class="workspace-avatar">K</div>
+          <div class="workspace-copy"><span>Workspace</span><strong>Kopi Kita</strong></div>
+          <span class="chevron">⌄</span>
+        </div>
+
+        <nav class="main-nav" aria-label="Navigasi utama">
+          <p class="nav-label">WORKSPACE</p>
+          <button class="nav-item active" data-view="overview"><span class="nav-icon">⌂</span>Overview</button>
+          <button class="nav-item" data-view="inbox"><span class="nav-icon">▣</span>Inbox <b class="nav-badge">8</b></button>
+          <button class="nav-item" data-view="branches"><span class="nav-icon">⌘</span>Cabang</button>
+          <button class="nav-item" data-view="team"><span class="nav-icon">♙</span>Tim &amp; peran</button>
+          <p class="nav-label second">OPERASIONAL</p>
+          <button class="nav-item" data-view="templates"><span class="nav-icon">▤</span>Template balasan</button>
+          <button class="nav-item" data-view="reports"><span class="nav-icon">◒</span>Laporan</button>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <div class="help-card"><div class="help-icon">?</div><div><strong>Butuh bantuan?</strong><span>Lihat panduan singkat</span></div></div>
+          <div class="user-mini"><div class="avatar user-avatar">AR</div><div><strong>Andi Rahman</strong><span>Admin pusat</span></div><span class="dots">•••</span></div>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <button class="mobile-menu" id="mobileMenu" aria-label="Buka menu">☰</button>
+          <div class="breadcrumb"><span>Workspace</span><b>/</b><strong id="crumb">Overview</strong></div>
+          <div class="top-actions"><button class="icon-btn" aria-label="Cari">⌕</button><button class="icon-btn notification" aria-label="Notifikasi">♧<i></i></button><div class="avatar top-avatar">AR</div></div>
+        </header>
+
+        <section class="page" id="page">
+          <div class="page-heading">
+            <div><p class="eyebrow">SENIN, 26 OKTOBER 2026</p><h1>Selamat pagi, Andi <span>✦</span></h1><p class="muted">Pantau layanan pelanggan dari semua cabang dalam satu tempat.</p></div>
+            <button class="primary-btn" id="newConversation">＋ Percakapan baru</button>
+          </div>
+
+          <div class="metric-grid">
+            <article class="metric-card accent-blue"><div class="metric-top"><span>Pesan masuk hari ini</span><span class="metric-icon">✉</span></div><strong>128</strong><div class="metric-foot positive">↗ 12,8% <span>dari kemarin</span></div></article>
+            <article class="metric-card accent-orange"><div class="metric-top"><span>Belum ditangani</span><span class="metric-icon">◷</span></div><strong>8</strong><div class="metric-foot warning">Perlu perhatian <span>segera</span></div></article>
+            <article class="metric-card accent-purple"><div class="metric-top"><span>Rata-rata respons</span><span class="metric-icon">◴</span></div><strong>14 <small>m</small></strong><div class="metric-foot positive">↘ 8,3% <span>lebih cepat</span></div></article>
+            <article class="metric-card accent-green"><div class="metric-top"><span>Selesai hari ini</span><span class="metric-icon">✓</span></div><strong>94</strong><div class="metric-foot positive">↗ 6,4% <span>dari kemarin</span></div></article>
+          </div>
+
+          <div class="content-grid">
+            <section class="panel inbox-panel">
+              <div class="panel-heading"><div><h2>Inbox perlu ditangani</h2><p class="muted">Percakapan terbaru dari seluruh cabang</p></div><button class="text-btn" data-view="inbox">Lihat semua <span>→</span></button></div>
+              <div class="filter-row"><button class="filter active">Semua <b>8</b></button><button class="filter">Belum ditugaskan <b>3</b></button><button class="filter">Prioritas tinggi <b>2</b></button></div>
+              <div class="conversation-list" id="conversationList">
+                <button class="conversation selected" data-conversation="rani"><div class="avatar avatar-pink">RP</div><div class="conversation-main"><div class="conversation-title"><strong>Rani Putri</strong><span>09:42</span></div><p>Halo, pesanan saya belum sampai...</p><div class="conversation-meta"><span class="channel whatsapp">● WhatsApp</span><span class="branch">Cabang Semarang</span></div></div><span class="unread-dot"></span></button>
+                <button class="conversation" data-conversation="bagas"><div class="avatar avatar-yellow">BS</div><div class="conversation-main"><div class="conversation-title"><strong>Bagas Saputra</strong><span>09:36</span></div><p>Bisa minta info promo minggu ini?</p><div class="conversation-meta"><span class="channel instagram">● Instagram</span><span class="branch">Cabang Solo</span></div></div><span class="status-pill new">Baru</span></button>
+                <button class="conversation" data-conversation="dina"><div class="avatar avatar-blue">DN</div><div class="conversation-main"><div class="conversation-title"><strong>Dina Nuraini</strong><span>09:18</span></div><p>Terima kasih, kak. Saya tunggu kabarnya.</p><div class="conversation-meta"><span class="channel webchat">● Web chat</span><span class="branch">Cabang Jakarta</span></div></div><span class="status-pill waiting">Menunggu</span></button>
+                <button class="conversation" data-conversation="fajar"><div class="avatar avatar-green">FS</div><div class="conversation-main"><div class="conversation-title"><strong>Fajar Setiawan</strong><span>Kemarin</span></div><p>Apakah bisa reservasi untuk 12 orang?</p><div class="conversation-meta"><span class="channel whatsapp">● WhatsApp</span><span class="branch">Cabang Bandung</span></div></div><span class="status-pill assigned">Ditugaskan</span></button>
+              </div>
+            </section>
+
+            <section class="panel chart-panel">
+              <div class="panel-heading"><div><h2>Performa layanan</h2><p class="muted">Volume percakapan minggu ini</p></div><button class="select-btn">7 hari⌄</button></div>
+              <div class="chart-summary"><div><span>Total percakapan</span><strong>482</strong></div><span class="chart-change">↗ 18,4%</span></div>
+              <div class="chart" aria-label="Grafik volume percakapan"><div class="grid-lines"><i></i><i></i><i></i><i></i></div><div class="bars"><div style="--h:52%"><span>Sen</span></div><div style="--h:68%"><span>Sel</span></div><div style="--h:44%"><span>Rab</span></div><div style="--h:82%"><span>Kam</span></div><div class="today" style="--h:94%"><span>Jum</span></div><div style="--h:63%"><span>Sab</span></div><div style="--h:38%"><span>Min</span></div></div></div>
+              <div class="legend"><span><i class="legend-dot teal"></i>Masuk</span><span><i class="legend-dot pale"></i>Selesai</span></div>
+            </section>
+          </div>
+
+          <div class="bottom-grid">
+            <section class="panel branch-panel"><div class="panel-heading"><div><h2>Ringkasan cabang</h2><p class="muted">Kondisi layanan per lokasi</p></div><button class="text-btn" data-view="branches">Kelola cabang <span>→</span></button></div><div class="branch-list"><div class="branch-row"><div class="branch-badge">S</div><div class="branch-info"><strong>Semarang</strong><span>46 percakapan aktif</span></div><div class="progress-wrap"><div class="progress"><i style="width:78%"></i></div><span>78%</span></div><span class="live-dot">● Online</span></div><div class="branch-row"><div class="branch-badge lilac">S</div><div class="branch-info"><strong>Solo</strong><span>28 percakapan aktif</span></div><div class="progress-wrap"><div class="progress"><i style="width:62%"></i></div><span>62%</span></div><span class="live-dot">● Online</span></div><div class="branch-row"><div class="branch-badge peach">J</div><div class="branch-info"><strong>Jakarta</strong><span>19 percakapan aktif</span></div><div class="progress-wrap"><div class="progress"><i style="width:47%"></i></div><span>47%</span></div><span class="live-dot offline">● Offline</span></div></div></section>
+            <section class="panel team-panel"><div class="panel-heading"><div><h2>Aktivitas tim</h2><p class="muted">Pembaruan terbaru</p></div><button class="more-btn">•••</button></div><div class="activity-list"><div class="activity"><div class="avatar avatar-small avatar-blue">AN</div><p><strong>Annisa</strong> menyelesaikan percakapan <b>“Tukar menu”</b><span>5 menit lalu</span></p></div><div class="activity"><div class="avatar avatar-small avatar-pink">DP</div><p><strong>Dimas</strong> mengambil 2 percakapan baru<span>18 menit lalu</span></p></div><div class="activity"><div class="avatar avatar-small avatar-yellow">SA</div><p><strong>Salsa</strong> mengganti status menjadi menunggu<span>36 menit lalu</span></p></div></div></section>
+          </div>
+          <footer>OmniDesk MVP <span>•</span> Workspace Kopi Kita <span>•</span> Data demo untuk presentasi</footer>
+        </section>
+      </main>
+    </div>
+    <div class="toast" id="toast">Percakapan baru siap dibuat ✦</div>
+    <script src="script.js"></script>
+  </body>
+</html>
